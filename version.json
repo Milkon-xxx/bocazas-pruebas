@@ -1,0 +1,56 @@
+{
+  "codigo": 40,
+  "version": "0.17.0",
+  "notas": [
+    "El juego estrena nombre, logo e icono: ahora se llama Tragones. Tu partida sigue igual."
+  ],
+  "fecha": "2026-12-28",
+  "tamReal": 112697884,
+  "sha256Real": "72fe140a2c32bbb9324208a50afcd8931edd0a5069e60cdbba2ed37af776e6ca",
+  "trozos": [
+    {
+      "archivo": "bocazas-0.17.0.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bocazas-0.17.0.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "bocazas-0.17.0.apk.3",
+      "tam": 12034588
+    }
+  ],
+  "parches": [
+    {
+      "de": 39,
+      "tamDe": 112596496,
+      "archivo": "bocazas-39-40.parche",
+      "tam": 13030316
+    },
+    {
+      "de": 37,
+      "tamDe": 109766880,
+      "archivo": "bocazas-37-40.parche",
+      "tam": 15697793
+    },
+    {
+      "de": 36,
+      "tamDe": 109749388,
+      "archivo": "bocazas-36-40.parche",
+      "tam": 15690820
+    },
+    {
+      "de": 35,
+      "tamDe": 109654332,
+      "archivo": "bocazas-35-40.parche",
+      "tam": 15747295
+    },
+    {
+      "de": 34,
+      "tamDe": 104529348,
+      "archivo": "bocazas-34-40.parche",
+      "tam": 20785876
+    }
+  ]
+}
